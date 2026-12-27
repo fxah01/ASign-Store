@@ -2,5 +2,26 @@
   "name": "ASign Store",
   "identifier": "com.alice.asign.store",
   "website": "https://github.com/fxah01/ASign-Store/releases",
-  "apps": []
+  "iconURL": "https://raw.githubusercontent.com/fxah01/ASign-Store/main/Ping.png",
+  "apps": [
+    {
+      "name": "POO",
+      "bundleIdentifier": "app.ping.inboxreader",
+      "developerName": "ASign Store",
+      "localizedDescription": "Ping 1.2",
+      "iconURL": "https://raw.githubusercontent.com/fxah01/ASign-Store/main/Ping.png",
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2026-12-27T18:38:37Z",
+          "size": 21127,
+          "downloadURL": "https://github.com/fxah01/ASign-Store/releases/download/Alice-v1.0/Ping-1.2.ipa"
+        }
+      ],
+      "version": "1.2",
+      "versionDate": "2026-12-27T18:38:37Z",
+      "downloadURL": "https://github.com/fxah01/ASign-Store/releases/download/Alice-v1.0/Ping-1.2.ipa",
+      "size": 21127
+    }
+  ]
 }
