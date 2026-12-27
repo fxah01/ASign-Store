@@ -2,26 +2,29 @@
   "name": "ASign Store",
   "identifier": "com.alice.asign.store",
   "website": "https://github.com/fxah01/ASign-Store/releases",
-  "iconURL": "https://raw.githubusercontent.com/fxah01/ASign-Store/main/Ping.png",
+  "iconURL": "https://github.com/user-attachments/assets/5200a0fb-c1bb-4d6d-b582-756cf535446e",
   "apps": [
     {
-      "name": "POO",
-      "bundleIdentifier": "app.ping.inboxreader",
-      "developerName": "ASign Store",
-      "localizedDescription": "Ping 1.2",
-      "iconURL": "https://raw.githubusercontent.com/fxah01/ASign-Store/main/Ping.png",
+      "name": "ALICE 4.16",
+      "bundleIdentifier": "com.garena.game.kgth.alicecheatv4.16.patch",
+      "developerName": "Alice",
+      "localizedDescription": "⚠️ ข้อควรปฏิบัติและคำแนะนำในการเล่น\r\n━━━━━━━━━━━━━━━━━━\r\n\r\n🎮 คำแนะนำสำหรับผู้ใช้งาน\r\n\r\n▸ 🎯 ไม่แนะนำให้เปิดใช้งานระบบล็อกเป้า\r\n▸ 🚫 หลีกเลี่ยงการยัดพุ่งหรือใช้งานฟังก์ชันหนักจนเกินไป\r\n▸ 📹 ผู้เล่นอื่นสามารถบันทึกคลิปเพื่อส่งรายงานได้\r\n\r\n━━━━━━━━━━━━━━━━━━\r\n\r\n🚨 โปรดอ่านก่อนเริ่มใช้งาน\r\n\r\nการใช้งานโปรแกรมช่วยเล่นทุกประเภทมีความเสี่ยงต่อการถูกระงับบัญชี โดยอาจได้รับบทลงโทษดังนี้\r\n\r\n🔸 ระงับบัญชี 1–7 วัน\r\n\r\n━━━━━━━━━━━━━━━━━━\r\n\r\n🛡️ เงื่อนไขและความรับผิดชอบ\r\n\r\nผู้ใช้งานต้องยอมรับความเสี่ยงและรับผิดชอบต่อผลที่เกิดขึ้นกับบัญชีของตนเองทุกกรณี\r\n\r\n❗ ไม่มีโปรแกรมช่วยเล่นใดปลอดภัย 100%\r\nแม้จะปฏิบัติตามคำแนะนำทั้งหมด ก็ยังมีโอกาสถูกแบนได้\r\n\r\nกรุณาศึกษาข้อมูลและพิจารณาความเสี่ยงก่อนใช้งานทุกครั้งครับ",
+      "iconURL": "https://github.com/user-attachments/assets/5200a0fb-c1bb-4d6d-b582-756cf535446e",
+      "screenshotURLs": [
+        "https://github.com/user-attachments/assets/48083859-8765-490f-9b4b-c41a60893338"
+      ],
       "versions": [
         {
-          "version": "1.2",
-          "date": "2026-12-27T18:38:37Z",
-          "size": 21127,
-          "downloadURL": "https://github.com/fxah01/ASign-Store/releases/download/Alice-v1.0/Ping-1.2.ipa"
+          "version": "1.64.11810130",
+          "date": "2026-12-27T21:42:39Z",
+          "size": 249176509,
+          "downloadURL": "https://github.com/fxah01/ASign-Store/releases/download/RoV/RoV_4.16.ipa"
         }
       ],
-      "version": "1.2",
-      "versionDate": "2026-12-27T18:38:37Z",
-      "downloadURL": "https://github.com/fxah01/ASign-Store/releases/download/Alice-v1.0/Ping-1.2.ipa",
-      "size": 21127
+      "version": "1.64.11810130",
+      "versionDate": "2026-12-27T21:42:39Z",
+      "downloadURL": "https://github.com/fxah01/ASign-Store/releases/download/RoV/RoV_4.16.ipa",
+      "size": 249176509
     }
   ]
 }
