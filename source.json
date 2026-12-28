@@ -5,15 +5,30 @@
   "iconURL": "https://github.com/user-attachments/assets/b2273e05-6e7a-4150-9df2-9d7bfb8922e0",
   "apps": [
     {
+      "name": "8 Ball Pool",
+      "bundleIdentifier": "com.miniclip.8ballpoolmult",
+      "developerName": "Alice",
+      "localizedDescription": "🔑 ราคากุญแจเข้าใช้งาน Alice Client\r\n• 1 วัน = 20 บาท\r\n• 7 วัน = 90 บาท\r\n• 31 วัน = 200 บาท\r\n\r\n☎️ ช่องทางติดต่อแอดมิน\r\n• ช่องทางติดต่อ (Tele) : https://t.me/aliceh4x",
+      "iconURL": "https://github.com/user-attachments/assets/35c2c96d-3d43-4729-b2e5-f1f2f5562713",
+      "versions": [
+        {
+          "version": "56.26.1",
+          "date": "2026-12-28T19:22:30Z",
+          "size": 107044837,
+          "downloadURL": "https://github.com/fxah01/ASign-Store/releases/download/8Ball/8BallPool_1.1.ipa"
+        }
+      ],
+      "version": "56.26.1",
+      "versionDate": "2026-12-28T19:22:30Z",
+      "downloadURL": "https://github.com/fxah01/ASign-Store/releases/download/8Ball/8BallPool_1.1.ipa",
+      "size": 107044837
+    },
+    {
       "name": "ALICE 4.16",
       "bundleIdentifier": "com.garena.game.kgth.alicecheatv4.16.patch",
       "developerName": "Alice",
       "localizedDescription": "⚠️ ข้อควรปฏิบัติและคำแนะนำในการเล่น\r\n━━━━━━━━━━━━━━━━━━\r\n\r\n🎮 คำแนะนำสำหรับผู้ใช้งาน\r\n\r\n▸ 🎯 ไม่แนะนำให้เปิดใช้งานระบบล็อกเป้า\r\n▸ 🚫 หลีกเลี่ยงการยัดพุ่งหรือใช้งานฟังก์ชันหนักจนเกินไป\r\n▸ 📹 ผู้เล่นอื่นสามารถบันทึกคลิปเพื่อส่งรายงานได้\r\n\r\n━━━━━━━━━━━━━━━━━━\r\n\r\n🚨 โปรดอ่านก่อนเริ่มใช้งาน\r\n\r\nการใช้งานโปรแกรมช่วยเล่นทุกประเภทมีความเสี่ยงต่อการถูกระงับบัญชี โดยอาจได้รับบทลงโทษดังนี้\r\n\r\n🔸 ระงับบัญชี 1–7 วัน\r\n\r\n━━━━━━━━━━━━━━━━━━\r\n\r\n🛡️ เงื่อนไขและความรับผิดชอบ\r\n\r\nผู้ใช้งานต้องยอมรับความเสี่ยงและรับผิดชอบต่อผลที่เกิดขึ้นกับบัญชีของตนเองทุกกรณี\r\n\r\n❗ ไม่มีโปรแกรมช่วยเล่นใดปลอดภัย 100%\r\nแม้จะปฏิบัติตามคำแนะนำทั้งหมด ก็ยังมีโอกาสถูกแบนได้\r\n\r\nกรุณาศึกษาข้อมูลและพิจารณาความเสี่ยงก่อนใช้งานทุกครั้งครับ",
       "iconURL": "https://github.com/user-attachments/assets/b2273e05-6e7a-4150-9df2-9d7bfb8922e0",
-      "screenshotURLs": [
-        "https://github.com/user-attachments/assets/48083859-8765-490f-9b4b-c41a60893338",
-        "https://github.com/user-attachments/assets/5200a0fb-c1bb-4d6d-b582-756cf535446e"
-      ],
       "versions": [
         {
           "version": "1.64.11810130",
@@ -25,7 +40,11 @@
       "version": "1.64.11810130",
       "versionDate": "2026-12-27T21:42:39Z",
       "downloadURL": "https://github.com/fxah01/ASign-Store/releases/download/RoV/RoV_4.16.ipa",
-      "size": 249176509
+      "size": 249176509,
+      "screenshotURLs": [
+        "https://github.com/user-attachments/assets/48083859-8765-490f-9b4b-c41a60893338",
+        "https://github.com/user-attachments/assets/5200a0fb-c1bb-4d6d-b582-756cf535446e"
+      ]
     }
   ]
 }
